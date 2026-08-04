@@ -1,9 +1,9 @@
 
 # Table of Contents
-[Pasteurization](#pasteurization)
-[History](#history)
-[Milk](#milk)
-[Medical Equipment](#medical-equipment)
+1. [Pasteurization](#pasteurization)
+2. [History](#history)
+3. [Milk](#milk)
+4. [Medical Equipment](#medical-equipment)
 
 # Pasteurization
 In food processing, pasteurization is a process of food presertvation in which packaged foods are treatec with mild heat to eliminate pathogens and exted shelf life.
