@@ -20,6 +20,16 @@ Medical equipment, notably respiratory and anesthesia equipment, is often disinf
 | Batch Pasteurization | Heat at 63 defrees| 30 minutes |
 | UHT | Heat at 138 degrees| 2 to 4 seconds |
 
+## Pasteurization of Milk
+This is a heat-treatment safety process that kills harmful germs, using main methods like High-Temperature Short-Time (HTST), Low-Temperature Long-Time (LTLT), and Ultra-High Temperature (UHT).
+### Main Methods
+* HTST (High-Temperature Short-Time): Heat milk to 71.7°C (161°F) for 15 seconds, then cool fast. This is the most common commercial method.
+* LTLT (Low-Temperature Long-Time): Heat milk to 63°C for 30 minutes in a vat or batch.
+* UHT (Ultra-High Temperature): Heat milk to 135°C–150°C 80°F for 2 to 4 seconds. This makes the milk last much longer without a fridge before opening.
+### Why It MattersK:
+* Kills bad germs: Destroys harmful bacteria like Salmonella, Listeria, and Mycobacterium tuberculosis.
+* Keeps milk fresh: Stops food spoilage and makes milk safe to drink without changing its main nutrition value.
+* Named after Louis Pasteur: Invented in the 1860s to keep drinks from going bad.
 
 <img width="460" height="345" alt="Milk" src="https://github.com/user-attachments/assets/4398c6d4-2ec3-43b0-8bda-b2762c01f42f" />
 
