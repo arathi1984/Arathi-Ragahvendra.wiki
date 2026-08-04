@@ -14,6 +14,12 @@ Milk is an excellent [medium] for microbial growth, and when it is stored at amb
 #### Medical Equipment
 Medical equipment, notably respiratory and anesthesia equipment, is often disinfected using hot water, as an alternative to chemical disinfection. The temperature is raised to 70 °C (158 °F) for 30 minutes. More thorough sterilization can be performed at higher temperatures and pressures in an autoclave.
 
+| HTST | Batch Pasterurization | UHT |
+--- | --- | --- |
+| Heat at 72 degrees for 15 minutes | 
+| Heat at 63 defrees for 30 minutes |
+| Heat at 138 degrees for 2 to 4 seconds |
+
 
 <img width="460" height="345" alt="Milk" src="https://github.com/user-attachments/assets/4398c6d4-2ec3-43b0-8bda-b2762c01f42f" />
 
