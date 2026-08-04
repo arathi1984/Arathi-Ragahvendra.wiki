@@ -6,6 +6,7 @@ Heating wine for preservation has been known in China since AD 1117 and was docu
 Milk is an excellent [medium] for microbial growth, and when it is stored at ambient temperature, bacteria and other pathogens soon proliferate. The US [Centers for Disease Control and Prevention] (CDC) says improperly handled raw milk is responsible for nearly three times more hospitalizations than any other food-borne disease source, making it one of the world's most dangerous food products.
 #### Medical Equipment
 Medical equipment, notably respiratory and anesthesia equipment, is often disinfected using hot water, as an alternative to chemical disinfection. The temperature is raised to 70 °C (158 °F) for 30 minutes. More thorough sterilization can be performed at higher temperatures and pressures in an autoclave.
+<img width="460" height="345" alt="Milk" src="https://github.com/user-attachments/assets/63b2559e-e995-4e4d-a2a5-a70198e2804f" />
 
 
 
