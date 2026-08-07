@@ -4,7 +4,7 @@ notes, user guides, install guides, and knowledge base articles for US healthcar
 impactful learning experiences that drive user adoption and support organizational goals.
 
 # Professional Experience
-## _Greenway Health Pvt Ltd - UX Technical Writer_
+## ABC Health Pvt Ltd - UX Technical Writer_
 Bangalore, IN
 12/2024 - 07/2026
 * Developed online help, release notes, user guides, and product documentation for US healthcare applications, ensuring clarity and
@@ -16,7 +16,7 @@ usability for end-users.
 * Created documentation for image standards to be incorporated across all the tech writing projects.
 * Worked extensively with clinician (Dentist) to document the Dental imaging system workflow.
 
-## _Accenture - Instructional Designer_
+## _VSF - Instructional Designer_
 Bangalore, IN
 * Designed engaging e-learning courses and instructional content.
 * Developed storyboards, assessments, and Section 508-compliant learning modules to enhance instructional design.
@@ -25,7 +25,7 @@ Bangalore, IN
 * Optimized e-learning modules for accessibility and user experience, leading to increased learner satisfaction.
 * Led course evaluation processes to identify gaps and refine instructional strategies, enhancing overall training quality.
 
-## _Wipro - Process Executive_
+## _POL - Process Executive_
 Bangalore, IN
 03/2010 - 07/2010
 * Managed operational processes to ensure quality and compliance, contributing to overall operational integrity.
@@ -33,7 +33,7 @@ Bangalore, IN
 * Streamlined routine procedures to enhance overall process efficiency and reduce operational bottlenecks.
 * Streamlined procedures to enhance process efficiency and alleviate operational bottlenecks.
 
-## _Fidelity Investments - Associate Specialist_
+## _INS - Associate Specialist_
 Bangalore, IN
 08/2007 - 03/2010
 * Processed operational and financial data ensuring regulatory compliance and accuracy.
