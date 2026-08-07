@@ -1,10 +1,10 @@
 # Professional Summary
-UX Technical Writer with 4.5 years of experience in creating and developing end-user documentation that includes online help, release
+**UX Technical Writer** with 4.5 years of experience in creating and developing end-user documentation that includes online help, release
 notes, user guides, install guides, and knowledge base articles for US healthcare software. Instructional Designer with 3 years experience in creating engaging E-learning solutions for enterprise and client- specific projects. Skilled at collaborating with clinicians, subject matter experts, and cross-functional stakeholders to understand business and learning requirements, feature implementations within UI, creating clear, user-centric documentation and effective training solutions. Recognized for strong communication, analytical thinking, problem-solving, and multitasking abilities. Passionate about transforming complex information into intuitive documentation and
 impactful learning experiences that drive user adoption and support organizational goals.
 
 # Professional Experience
-## Greenway Health Pvt Ltd - UX Technical Writer
+## _Greenway Health Pvt Ltd - UX Technical Writer_
 Bangalore, IN
 12/2024 - 07/2026
 * Developed online help, release notes, user guides, and product documentation for US healthcare applications, ensuring clarity and
@@ -16,7 +16,7 @@ usability for end-users.
 * Created documentation for image standards to be incorporated across all the tech writing projects.
 * Worked extensively with clinician (Dentist) to document the Dental imaging system workflow.
 
-## Accenture - Instructional Designer
+## _Accenture - Instructional Designer_
 Bangalore, IN
 * Designed engaging e-learning courses and instructional content.
 * Developed storyboards, assessments, and Section 508-compliant learning modules to enhance instructional design.
@@ -25,7 +25,7 @@ Bangalore, IN
 * Optimized e-learning modules for accessibility and user experience, leading to increased learner satisfaction.
 * Led course evaluation processes to identify gaps and refine instructional strategies, enhancing overall training quality.
 
-## Wipro - Process Executive
+## _Wipro - Process Executive_
 Bangalore, IN
 03/2010 - 07/2010
 * Managed operational processes to ensure quality and compliance, contributing to overall operational integrity.
@@ -33,7 +33,7 @@ Bangalore, IN
 * Streamlined routine procedures to enhance overall process efficiency and reduce operational bottlenecks.
 * Streamlined procedures to enhance process efficiency and alleviate operational bottlenecks.
 
-## Fidelity Investments - Associate Specialist
+## _Fidelity Investments - Associate Specialist_
 Bangalore, IN
 08/2007 - 03/2010
 * Processed operational and financial data ensuring regulatory compliance and accuracy.
@@ -46,4 +46,5 @@ Bangalore, IN
 | * Product Documentation | * E-learning | * Lectora |
 | * Install Guides | * Assessments | * Articulate Storyline |
 
+Email to: [Arathi](mailto:arathirao.bt@gmail.com)
 
