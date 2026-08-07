@@ -40,12 +40,10 @@ Bangalore, IN
 * Coordinated cross-departmental communication to streamline workflow and minimize process delays.
 * Facilitated training sessions to drive adoption of new software systems and improve user engagement.
 
-| Core Competencies | Instructional Design | Documentation Tools |
+| Technical Writing | Instructional Design | Documentation Tools |
 --- | --- | --- |
-* User Guides
-* Online Help
-* Release Notes
-* Knowledge Base articles
-* Install guides
-* UX Documentation
-* Product Documentation | 
+| * Release Notes | * Story Boarding | * Madcap Flare |
+| * Product Documentation | * E-learning | * Lectora |
+| * Install Guides | * Assessments | * Articulate Storyline |
+
+
