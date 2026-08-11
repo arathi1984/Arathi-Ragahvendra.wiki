@@ -16,5 +16,9 @@
 
 The page highlights the importance of *balance*.
 
+You can watch the following video:
+
+[Watch the video](https://www.youtube.com/watch?v=AB3J8ufDYHQ&t=1518s)
+
 ~~This is not required~~.
 
