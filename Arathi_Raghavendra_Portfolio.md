@@ -55,7 +55,7 @@ Expected result: Spran EHR creates the patient record and displays the patient's
 ## Sample 2: Installation & Configuration Guide
 ### Spran EHR Desktop Client: Initial Setup
 
-Audience: IT administrators, SIS team, application support teams
+Audience: IT administrators, application support teams
 
 ### Prerequisites:
 * Supported operating system
@@ -130,5 +130,8 @@ Module flow:
 
 Design approach: Use short screens, task-based language, realistic interface examples, immediate feedback, and a scenario-based knowledge check.
 
+## Contact
+Arathi Raghavendra
+Email: [Arathi Raghavendra](mailto:arathorao.bt@gmail.com) or (raghavendraarathi@gmail.com)
 
 
