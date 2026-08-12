@@ -131,8 +131,9 @@ Module flow:
 Design approach: Use short screens, task-based language, realistic interface examples, immediate feedback, and a scenario-based knowledge check.
 
 ## Contact
-Arathi Raghavendra
-Email: [Arathi Raghavendra](mailto:arathorao.bt@gmail.com) or (raghavendraarathi@gmail.com)
-LinkedIn Profile: [Arathi Raghavendra] (https://www.linkedin.com/in/arathi-raghavendra-56b74010/)
+**Arathi Raghavendra**
+*Email: [Arathi Raghavendra](mailto:arathorao.bt@gmail.com) or (raghavendraarathi@gmail.com)*
+
+*LinkedIn Profile: [Arathi Raghavendra] (https://www.linkedin.com/in/arathi-raghavendra-56b74010/)*
 
 
