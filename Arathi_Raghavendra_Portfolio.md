@@ -1,7 +1,7 @@
 # ARATHI RAGHAVENDRA
 Technical Writer | UX Documentation | Instructional Design Specialist
 
-# Professional Portfolio
+## Professional Portfolio
 Healthcare Software | User & Developer Documentation | Markdown | GitHub | Structured Content | Madcap Flare
 
 ## Professional Profile
@@ -63,7 +63,7 @@ Audience: IT administrators, application support teams
 * Application installer
 * Configuration values supplied by an administrator
 
-### Install the client:
+### Installation Process:
 1. Run the installer as an administrator.
 1. Accept the **License Agreement**.
 1. Select the **Installation** directory.
@@ -101,14 +101,14 @@ Resolved issues:
 ### Patient Registration — UX Content Specification
 User goal: Add a patient quickly and confidently without creating duplicate records or entering incomplete information.
 
-UI content:
+#### UI content:
 * Primary action: **Create Patient**
 * Secondary action: **Cancel**
 * Search prompt: Search by **name**, **date of birth**, or **patient ID**
 * Recommended validation: Enter the patient's date of birth in MM/DD/YYYY format.
 * Duplicate warning: “A patient with similar information already exists. Review the existing record before creating a new patient.”
 
-UX considerations:
+#### UX considerations:
 * Use action-oriented labels.
 * Keep error messages specific and actionable.
 * Avoid unexplained technical terminology.
@@ -118,7 +118,7 @@ UX considerations:
 ### Module Learning — Register a New Patient
 Learning objective: After completing this module, You will be able to create a patient record and identify practices that help avoid duplicate records.
 
-Module flow:
+#### Module flow:
 1. Why accurate registration matters
 2. Demonstration
 3. Practice
@@ -131,9 +131,10 @@ Module flow:
 Design approach: Use short screens, task-based language, realistic interface examples, immediate feedback, and a scenario-based knowledge check.
 
 ## Contact
+
 **Arathi Raghavendra**
 
-*Email: [Arathi Raghavendra](mailto:arathorao.bt@gmail.com) or (raghavendraarathi@gmail.com)*
+*Email: [Arathi Raghavendra](mailto:arathorao.bt@gmail.com)*
 
 *LinkedIn Profile:(https://www.linkedin.com/in/arathi-raghavendra-56b74010/)*
 
