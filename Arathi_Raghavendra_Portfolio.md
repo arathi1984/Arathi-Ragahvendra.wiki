@@ -30,11 +30,11 @@ This portfolio demonstrates the ability to plan, structure, write, review, and p
 
 ## Sample 1: Product User Guide
 
-### SpranCare EHR: Register a New patient
+### Spran EHR: Register a New patient
 
 Audience: Front-desk and clinical administration users.
 
-Purpose: use this procedure to create/register a new patient record in the portal when the patient does not already exist in ABC Health EHR.
+Purpose: Use this procedure to create/register a new patient record in the portal when the patient does not already exist in Spran EHR.
 
 ### Before you begin: 
 
@@ -50,10 +50,10 @@ Procedure:
 
 *Tip: Search for an existing patient before creating a new record. This helps prevent duplicate records.*
 
-Expected result: SpranCare EHR creates the patient record and displays the patient's profile page.
+Expected result: Spran EHR creates the patient record and displays the patient's profile page.
 
 ## Sample 2: Installation & Configuration Guide
-### SpranCare EHR Desktop Client: Initial Setup
+### Spran EHR Desktop Client: Initial Setup
 
 Audience: IT administrators, SIS team, application support teams
 
@@ -74,15 +74,15 @@ Audience: IT administrators, SIS team, application support teams
 
 ## Sample 3: Troubleshooting Guide
 
-### Unable to Sign In to SpranCare EHR Portal
+### Unable to Sign In to Spran EHR Portal
 
 1. Verify your username: Confirm that you are using the assigned username and check for accidental spaces or incorrect casing.
-1. Check the environment: Confirm that the application is connected to the correct environment. If other users have the same issue, contact the application administrator.
+1. Check the environment: Confirm that the application is connected to the correct environment/server. If other users have the same issue, contact the application administrator.
 1. Reset your password: Use the organisation's password-reset process. Do not send your password to support personnel.
 1. If the issue persists: Record the exact error message, time, application version, and steps that led to the problem. Provide these details to support.
 
 ## Sample 4 — Release Notes
-### SpranCare EHR — Release 5.1
+### Spran EHR — Release 5.1
 Release date: August 2026
 
 What's new:
@@ -90,7 +90,7 @@ What's new:
 * Administrators can configure session timeout settings.
 
 Improvements:
-* Improved validation/toast messages for clarity.
+* Improved toast messages of icons on the UI for clarity.
 * Faster loading for large patient searches.
 
 Resolved issues:
@@ -113,6 +113,22 @@ UX considerations:
 * Keep error messages specific and actionable.
 * Avoid unexplained technical terminology.
 * Maintain consistent terminology
+
+## Sample 6: Instructional Design
+### Module Learning — Register a New Patient
+Learning objective: After completing this module, You will be able to create a patient record and identify practices that help avoid duplicate records.
+
+Module flow:
+1. Why accurate registration matters
+2. Demonstration
+3. Practice
+4. Knowledge check
+5. Summary
+
+**Knowledge check: A patient appears to already exist. What should you do before creating a new record?**
+* Correct answer: Review the existing patient record and confirm whether it belongs to the patient.
+
+Design approach: Use short screens, task-based language, realistic interface examples, immediate feedback, and a scenario-based knowledge check.
 
 
 
