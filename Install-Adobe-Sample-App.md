@@ -14,4 +14,4 @@ The system downloads the installation file.
 
 ***Warning: Do not turn off your computer while the application is being installed.***
 
-References: For more information, visit [Adobe Support] (www.adobesupport.com)
+For more information, visit [Adobe Support](https://www.adobesupport.com)
